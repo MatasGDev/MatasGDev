@@ -1,6 +1,6 @@
-# Hi there, I'm Matas 👋
+# Hi there, I'm Matas
 
-## Software Engineering Student 🎓
+## Software Engineering Student
 
 --
 **Languages:**
@@ -14,10 +14,10 @@
 ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
 --
 
-### 📬 Connect with Me
+### Connect with Me
 
-* 💼 **LinkedIn:** [https://www.linkedin.com/in/matas-gustas/](https://www.linkedin.com/in/matas-gustas/)
-* 📧 **Email:** magustas005@gmail.com
+*  **LinkedIn:** [https://www.linkedin.com/in/matas-gustas/](https://www.linkedin.com/in/matas-gustas/)
+*  **Email:** magustas005@gmail.com
 <!--
 **MatasGDev/MatasGDev** is a special repository because its `README.md` (this file) appears on your GitHub profile.
 -->
